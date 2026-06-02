@@ -1,0 +1,148 @@
+body {
+    background: #f5f7fb;
+    color: #212529;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.page-title {
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+    border-radius: 18px;
+}
+
+.form-control {
+    border-radius: 12px;
+    border: 1px solid #d8dee9;
+    padding: 10px 14px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.btn {
+    border-radius: 12px;
+    padding: 9px 18px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.btn-outline-primary {
+    border-color: #0d6efd;
+    color: #0d6efd;
+}
+
+.btn-outline-primary:hover {
+    background: #0d6efd;
+    color: white;
+}
+
+.btn-outline-secondary {
+    border-color: #adb5bd;
+    color: #495057;
+}
+
+.btn-outline-secondary:hover {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background: #bb2d3b;
+    border-color: #b02a37;
+}
+
+.product-card {
+    transition: 0.2s ease;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.product-title {
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.product-description {
+    color: #6c757d;
+    min-height: 48px;
+}
+
+.product-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.search-box {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+}
+
+.alert {
+    border-radius: 14px;
+    border: none;
+}
+
+.badge {
+    border-radius: 10px;
+    padding: 8px 12px;
+}
+
+.details-card {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.details-price {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.details-date {
+    color: #6c757d;
+}
+
+.empty-box {
+    background: white;
+    border-radius: 18px;
+    padding: 32px;
+    text-align: center;
+    color: #6c757d;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
